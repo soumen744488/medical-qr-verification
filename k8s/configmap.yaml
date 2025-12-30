@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: medical-qr-config
+  namespace: default
+data:
+  SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/medical_qr_db
+  SPRING_DATASOURCE_USERNAME: postgres
+  JWT_EXPIRATION: "86400000"
+
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: medical-qr-secret
+  namespace: default
+type: Opaque
+stringData:
+  SPRING_DATASOURCE_PASSWORD: "1001"
+  JWT_SECRET: "your-secret-key-change-this-in-production-please"
