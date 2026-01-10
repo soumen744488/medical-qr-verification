@@ -9,7 +9,7 @@ services:
       POSTGRES_PASSWORD: 1001
       POSTGRES_DB: medical_qr_db
     ports:
-      - "5432:5432"
+      - "5433:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
@@ -37,17 +37,17 @@ services:
     volumes:
       - ./backend/target:/app/target
 
-  frontend:
-    build:
-      context: ./frontend
-      dockerfile: Dockerfile
-    container_name: medical-qr-frontend
-    ports:
-      - "80:80"
-    environment:
-      REACT_APP_API_URL: http://backend:8080
-    depends_on:
-      - backend
+  # frontend:
+  #   build:
+  #     context: ./frontend
+  #     dockerfile: Dockerfile
+  #   container_name: medical-qr-frontend
+  #   ports:
+  #     - "80:80"
+  #   environment:
+  #     REACT_APP_API_URL: http://backend:8080
+  #   depends_on:
+  #     - backend
 
 volumes:
   postgres_data:
