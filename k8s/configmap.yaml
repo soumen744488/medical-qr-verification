@@ -17,4 +17,4 @@ metadata:
 type: Opaque
 stringData:
   SPRING_DATASOURCE_PASSWORD: "1001"
-  JWT_SECRET: "your-secret-key-change-this-in-production-please"
+  JWT_SECRET: "my-super-secret-jwt-key-for-hs512-algorithm-must-be-at-least-512-bits-long-1234567890"

@@ -29,7 +29,7 @@ services:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/medical_qr_db
       SPRING_DATASOURCE_USERNAME: postgres
       SPRING_DATASOURCE_PASSWORD: 1001
-      JWT_SECRET: your-secret-key-change-this-in-production
+      JWT_SECRET: my-super-secret-jwt-key-for-hs512-algorithm-must-be-at-least-512-bits-long-1234567890
       JWT_EXPIRATION: 86400000
     depends_on:
       postgres:
